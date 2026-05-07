@@ -1,0 +1,55 @@
+{
+    "total_marks": 50.0,
+    "sections": [
+        {
+            "section_name": "SECTION 1",
+            "questions": [
+                {
+                    "question_number": "BOS",
+                    "text_preview": "Suzuki Company entered into the following transactions. Classify each as an operating activity-O, investing activity-I, financing activity-F, non-cash activity-NC or none of the above-N. Also state whether the transaction results in an increase(I ) in cash, a decrease(D ) in cash, or no effect on cash.",
+                    "marks": 10.0
+                },
+                {
+                    "question_number": "EOQ",
+                    "text_preview": "You are the CFO of Ecofoods Ltd, a leading player in the food and beverage industry, whose results have been recently declared. Based on the following information (see appendix for key financial highlights), prepare a Letter to the shareholder highlighting the performance overview of the company in the annual report.",
+                    "marks": 10.0
+                }
+            ]
+        },
+        {
+            "section_name": "SECTION 2",
+            "questions": [
+                {
+                    "question_number": "BOQ",
+                    "text_preview": "Explain the primary purpose and an advantage of using Common-Sized Statements and Horizontal Analysis in financial statement analysis.",
+                    "marks": 4.0
+                },
+                {
+                    "question_number": "EOQ",
+                    "text_preview": "Define liquidity and solvency in the context of financial health. Why is it important for an analyst to assess both, rather than just one?",
+                    "marks": 4.0
+                },
+                {
+                    "question_number": "EOQ",
+                    "text_preview": "Explain the components of the 3-step DuPont Analysis and how breaking down Return on Equity (ROE) using this framework provides deeper insights than just looking at the ROE ratio alone.",
+                    "marks": 4.0
+                },
+                {
+                    "question_number": "BOQ",
+                    "text_preview": "As the Chief Financial Officer (CFO) of \"Tech Innovate Inc.\", you are presented with the following summary of financial ratios for the past two years:",
+                    "marks": 6.0
+                },
+                {
+                    "question_number": "EOQ",
+                    "text_preview": "\"Global Innovators Inc.\" reported a Return on Equity (ROE) of 15% last year. The CEO believes this is good but wants to understand the underlying drivers and how future strategic decisions might impact it.",
+                    "marks": 6.0
+                },
+                {
+                    "question_number": "EOQ",
+                    "text_preview": "Financial Decisions and Working Capital You are advising a newly appointed CEO on managing the company\u2019s working capital.",
+                    "marks": 6.0
+                }
+            ]
+        }
+    ]
+}

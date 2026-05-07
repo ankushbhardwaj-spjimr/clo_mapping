@@ -1,0 +1,79 @@
+{
+    "total_marks": 50.0,
+    "sections": [
+        {
+            "section_name": "SECTION 1",
+            "questions": [
+                {
+                    "question_number": "1",
+                    "text_preview": "Suzuki Company entered into the following transactions. Classify each as \u2026",
+                    "marks": 10.0
+                },
+                {
+                    "question_number": "2",
+                    "text_preview": "You are the CFO of Ecofoods Ltd, a leading player in the food and beverage industry, whose results have been recently declared.",
+                    "marks": 10.0
+                }
+            ],
+            "marks": 30.0
+        },
+        {
+            "section_name": "SECTION 2",
+            "questions": [
+                {
+                    "question_number": "1",
+                    "text_preview": "Explain X and Y.",
+                    "marks": null
+                },
+                {
+                    "question_number": "2",
+                    "text_preview": "Story context... Required (6 Marks): (a) Explain...",
+                    "marks": 6.0
+                }
+            ],
+            "marks": null
+        },
+        {
+            "section_name": "Section 2A",
+            "questions": [
+                {
+                    "question_number": "1",
+                    "text_preview": "Explain the primary purpose and an advantage of using Common-Sized Statements and Horizontal Analysis in financial statement analysis.",
+                    "marks": 4.0
+                },
+                {
+                    "question_number": "2",
+                    "text_preview": "Define liquidity and solvency in the context of financial health. Why is it important for an analyst to assess both, rather than just one?",
+                    "marks": 4.0
+                },
+                {
+                    "question_number": "3",
+                    "text_preview": "Explain the components of the 3-step DuPont Analysis and how breaking down Return on Equity (ROE) using this framework provides deeper insights than just looking at the ROE ratio alone.",
+                    "marks": 4.0
+                }
+            ],
+            "marks": 12.0
+        },
+        {
+            "section_name": "SECTION 1",
+            "questions": [
+                {
+                    "question_number": "1",
+                    "text_preview": "As the Chief Financial Officer (CFO) of Tech Innovate Inc.",
+                    "marks": null
+                },
+                {
+                    "question_number": "2",
+                    "text_preview": "Global Innovators Inc. reported a Return on Equity (ROE) of 15% last year.",
+                    "marks": null
+                },
+                {
+                    "question_number": "3",
+                    "text_preview": "Financial Decisions and Working Capital You are advising a newly appointed CEO on managing the company's working capital.",
+                    "marks": null
+                }
+            ],
+            "marks": null
+        }
+    ]
+}

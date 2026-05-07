@@ -1,0 +1,45 @@
+{
+    "total_marks": 50.0,
+    "sections": [
+        {
+            "section_name": "SECTION 1: (Total 20 Marks)",
+            "sub_sections": [
+                {
+                    "sub_section_name": "",
+                    "questions": [
+                        {
+                            "question_number": "",
+                            "full_text": "",
+                            "marks": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "section_name": "SECTION 2: (Total 30 Marks)",
+            "sub_sections": [
+                {
+                    "sub_section_name": "Section 2A: (12 Marks)",
+                    "questions": [
+                        {
+                            "question_number": "EOSS",
+                            "full_text": "EOSS",
+                            "marks": null
+                        }
+                    ]
+                },
+                {
+                    "sub_section_name": "Section 2B: (18 Marks)",
+                    "questions": [
+                        {
+                            "question_number": "2",
+                            "full_text": "Appendix for Q2 (Section 1)",
+                            "marks": null
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

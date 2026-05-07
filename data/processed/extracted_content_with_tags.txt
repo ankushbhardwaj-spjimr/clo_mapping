@@ -1,0 +1,134 @@
+PGDM & PGDM (BM) 2025-27 _FASA 2025_ END TERM EXAM
+CLOSED BOOK (ONLY RATIO FORMULAE SHEET PERMITTED)
+PLEASE WRITE YOUR CALCULATIONS / WORKINGS / FORMULAS
+/ ASSUMPTIONS (WHEREVER APPLICABLE) TO JUSTIFY YOUR
+ANSWERS. ELSE MARKS WILL NOT BE AWARDED.
+Please be brief. Please use concise points for answering / explaining
+Use of calculator, paper, pencil for rough work (if needed) is
+allowed
+Assume missing data (if any) on a reasonable & defensible basis –
+please state your assumptions
+TOTAL MARKS : 50 TOTAL TIME : 90 MINUTES
+BOS
+SECTION 1: (Total 20 Marks)
+Bsub
+BOQ
+Suzuki Company entered into the following transactions. Classify
+each as
+an operating activity-O
+investing activity-I
+financing activity-F
+non-cash activity-NC or
+none of the above-N
+
+Also state whether the transaction results in an increase(I ) I n cash,
+a decrease(D ) in cash, or no effect on cash. ( Marks: 10) (CLO 4)
+Activity
+Increase/ Decrease
+(a) Depreciation on Fixed Asset
+(b) Received dividend from an affiliate.
+(c) Gain on sale of PPE
+(d) Purchased copyrights with cash.
+(e) Made a two-year loan to a subsidiary.
+(f) Paid interest on bank overdraft.
+(g) Converted debentures to equity shares.
+(h) Received payments from customers.
+(i) Purchased investments with cash.
+
+(j) Purchased a 60-day certificate of deposit with cash.
+EOQ
+You are the CFO of Ecofoods Ltd, a leading player in the food and
+beverage industry, whose results have been recently declared. Based
+on the following information (see appendix for key financial
+highlights), prepare a Letter to the shareholder highlighting the
+performance overview of the company in the annual report. (CLOs
+4,5,6)
+[Maximum words: Should not more than 300; key highlights should
+be stated in points] (10 Marks)
+EOQ
+BOS
+SECTION 2: (Total 30 Marks)
+Bsub
+Section 2A: (12 Marks)
+BOQ
+Explain the primary purpose and an advantage of using Common-
+Sized Statements and Horizontal Analysis in financial statement
+analysis. (4 Marks) (CLO 5)
+EOQ
+
+Define liquidity and solvency in the context of financial health.
+Why is it important for an analyst to assess both, rather than just
+one? (4 Marks) (CLOs 5 & 6)
+EOQ
+Explain the components of the 3-step DuPont Analysis and how
+breaking down Return on Equity (ROE) using this framework
+provides deeper insights than just looking at the ROE ratio alone. (4
+Marks) (CLOs 4,5,6)
+EOQ
+EOSS
+Bsub
+Section 2B: (18 Marks)
+BOQ
+As the Chief Financial Officer (CFO) of "Tech Innovate Inc.", you are
+presented with the following summary of financial ratios for the
+past two years: (CLOs 4,5,6)
+Ratio
+Year 1
+Year 2
+Industry Average
+Current Ratio
+1.8x
+
+1.2x
+1.5x
+Debt-to-Equity Ratio
+0.5x
+1.2x
+0.8x
+Net Profit Margin
+10%
+8%
+9%
+Inventory Turnover
+8 times
+5 times
+7 times
+Required (6 Marks):
+Analyze the trends in Tech Innovate Inc.'s financial health from
+Year 1 to Year 2, comparing them to the industry average.
+Based on your analysis, provide two key areas of concern that you,
+as CFO, would prioritize for immediate action. For each area,
+suggest one specific strategic initiative.
+EOQ
+
+"Global Innovators Inc." reported a Return on Equity (ROE) of 15%
+last year. The CEO believes this is good but wants to understand the
+underlying drivers and how future strategic decisions might impact
+it. (CLOs 4,5,6)
+Required (6 Marks):
+Explain to the CEO how ROE can be influenced by decisions related
+to: (i) Pricing Strategy, (ii) Asset Utilization, and (iii) Debt
+Financing.
+If Global Innovators Inc. decides to invest heavily in a new, state-of-
+the-art manufacturing plant, which component of the DuPont
+analysis (profitability, asset turnover, or financial leverage) would
+be most directly affected in the short-term, and how? As CEO, what
+would be your expectation for the long-term impact on ROE?
+EOQ
+Financial Decisions and Working Capital You are advising a newly
+appointed CEO on managing the company’s working capital. The
+CEO is considering the following independent business decisions:
+(CLOs 4,5,6)
+Implementing a stricter credit policy for customers, reducing the
+average collection period.
+Adopting a “Just-In-Time” (JIT) inventory system, significantly
+reducing raw material and finished goods stock.
+Extending payment terms with key suppliers from 30 days to 60
+days.
+Required (6 Marks): For each decision, explain its direct impact on
+the company’s Cash Conversion Cycle (CCC) and discuss one
+potential advantage and one potential disadvantage for the business
+as a whole.
+
+EOQ
+Appendix for Q2 (Section 1)

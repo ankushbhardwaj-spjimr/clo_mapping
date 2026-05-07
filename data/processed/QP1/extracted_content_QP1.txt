@@ -1,0 +1,551 @@
+ 
+1 
+PGDM/BM 25-27 Quantitative Methods-I 
+End-Term 
+Duration: 2 hours        Total marks: 80 
+ 
+1. There are three companies that produce a critical electronic navigation component (ENC) 
+used in the aerospace industry. These companies are Alice Manufacturing, Byte International, 
+and Cognizant Technologies. Alice makes 85% of the ENCs, Byte makes 10%, and Cognizant 
+makes the remaining 5%. The ENCs made by Alice have a 2.5% rate of defects, the ones made 
+by Byte have a 4.0% rate of defects, and the ones made by Cognizant have a 6% rate of defects.  
+If an ENC is randomly selected from the general population of ENCs, the probability that it 
+was made by Alice is _______. If this ENC is later tested and found to be defective, the 
+probability that it was made by Alice is _______. (2 marks) [CLO 2] 
+ 
+(i)     0.15; 0.85 
+(ii)     0.85; 0.85 
+(iii)    0.85; 0.77 
+(iv)    0.85; 0.80 
+(v)     0.85; 0.75 
+ 
+ 
+For question No. 2 to 4 , refer to the following problem: 
+ 
+Government auditors routinely check tax returns to determine whether calculation errors were 
+made. They also attempt to detect fraudulent returns. There are several methods that dishonest 
+taxpayers use to evade income tax. One method is not to declare various sources of income. 
+Auditors have several detection methods, including spending patterns. Another form of tax 
+fraud is to invent deductions that are not real. After analyzing the returns of thousands of self-
+employed taxpayers, an auditor has determined that 45% of fraudulent returns contain two 
+suspicious deductions, 28% contain one suspicious deduction, and the rest have no suspicious 
+deductions. Among honest returns, the rates are 11% for two deductions, 18% for one 
+deduction, and 71% for no deductions. The auditor believes that 5% of the returns of self-
+employed individuals contain significant fraud. [CLO 2] 
+2. The auditor has just received a tax return for a self-employed individual that contains one 
+suspicious expense deduction. What is the probability that this tax return contains significant 
+fraud? (2 mark) 
+(i)     0.0757 
+(ii)     0.2800 
+(iii)    0.9243 
+(iv)    0.1800 
+(v)     None of the above 
+ 
+
+ 
+2 
+3. What is the probability that a randomly selected tax return contains two suspicious 
+deductions? (2 mark) 
+(i)    0.050 
+(ii)    0.688 
+(iii)   0.185 
+(iv)   0.127 
+(v)    None of the above 
+4. If the auditor receives a tax return with no suspicious deductions, what is the probability that 
+it is fraudulent? (2 mark) 
+(i)    0.7100 
+(ii)    0.2700 
+(iii)   0.0196 
+(iv)   0.9803 
+(v)    None of the above 
+ 
+For question No. 5 to 7, refer to the following problem: 
+MileGuard is a premium tire manufacturer known for long-lasting, durable tires for both 
+commercial and personal vehicles. The company invests heavily in R&D to ensure tire 
+reliability and is currently reviewing its replacement guarantee policy, marketing messaging, 
+and production performance based on statistical quality control. According to internal testing, 
+the lifetimes (in miles) of MileGuard tires is normally distributed with a mean lifetime of 𝜇=
+40,000 miles and standard deviation 𝜎= 2000 miles.  
+ 
+5. MileGuard wants to offer a free replacement guarantee for any tire that fails early. If the 
+company wants to limit the replacements to only 5% of all tires sold, what number of miles 
+should be included in the following guarantee? “We will replace any tire free of charge if the 
+lifetime of the tire is less than _______miles”. (2 mark) 
+(i)     44660 
+(ii)     40008 
+(iii)    35347 
+(iv)    40020 
+(v)     36710 
+ 
+6. For advertising purposes, MileGuard would like to make the following statement:                    
+“90% of MileGuard tires last between ______ and ______ miles.” What mileage interval, 
+centered around the mean, should be advertised? (2 mark) 
+(i)      [38,000,42000] 
+(ii)      [36710,43290] 
+(iii)     [36000,44000] 
+(iv)     [35340,44660] 
+(v)      [34848,45152] 
+ 
+
+ 
+3 
+7. MileGuard has recently fulfilled a large order of 3,000 tires. Assuming the tires are selected 
+at random from regular production, how many of these tires are expected to have a lifetime of 
+less than 35,000 miles? (2 mark) 
+(i)       18.63 
+(ii)       0.0062 
+(iii)      0 
+(iv)      1481.4 
+ 
+For question No. 8 to 9, refer to the following problem: 
+FoodBasket is a rapidly growing online grocery delivery platform. To better understand 
+fluctuations in demand and ensure efficient operations, FoodBasket tracked daily customer 
+order volume over the last 100 days. The daily order volume at FoodBasket followed a bell-
+shaped distribution with a mean of 1,200 orders and a standard deviation of 150 orders.  
+8. Approximately how many days had daily order volumes between 1,050 and 1,350? (2 marks) 
+(i)      68 days 
+(ii)      95 days 
+(iii)     99 days 
+(iv)     89 days 
+9. To be well prepared for high and low demand scenarios, the operations team wants to know 
+the range within which 95% of daily order volumes fall. Which of the following is the correct 
+estimate of this 95% interval? 
+(i)   [1,050, 1,350] 
+(ii)   [750, 1,650] 
+(iii)  [1,100, 1,300] 
+(iv)  [900, 1500] 
+ 
+For question No. 10 to 12, refer to the following problem: 
+Medicure Pharma Ltd., a pharmaceutical company, claims that its newly launched pain reliever 
+is 95% effective in relieving headache pain. A consumer group decides to select a sample of 
+20 people at random who suffer from headaches and give them the medicine. They will then 
+count the number of people who indicate to have experienced relief from their pain. Assume 
+that the effect of the drug on each person is independent of the effect on all other people 
+receiving the drug . (CLO 2) 
+10. What is the probability that the sample of 20 people will have 18 or fewer who experience 
+pain relief? (2 mark) 
+(i) 
+0.7358 
+(ii) 
+0.8648 
+(iii) 
+0.2642 
+(iv) 
+0.0755 
+(v) 
+0.9245 
+(vi) 
+None of the options 
+
+ 
+4 
+11. What is the expected number of people in the sample who will experience pain relief? (2 
+mark) 
+(i) 
+15 
+(ii) 
+19 
+(iii) 
+0.95 
+(iv) 
+20 
+(v) 
+1.9 
+(vi) 
+None of the options 
+12. What is the standard deviation in the number of people who experience pain relief? 
+(i)     0.3082 
+(ii)     0.9747 
+(iii)    1.2649 
+(iv)    1.5 
+(v)     None of the above 
+ 
+13. An electrical contractor orders circuits from a wholesale supplier. The supplier is aware 
+that the probability of a circuit being defective is 0.03. The contractor decides to select a 
+random sample of 20 circuits from the shipment that is received and test the circuits to 
+determine their quality. If the number of defectives in the sample is 2 or greater, the contractor 
+will return the entire shipment to the supplier. What is the probability that the shipment will be 
+rejected by the contractor? (2 mark) (CLO 2) 
+(i) 
+0.9991  
+(ii) 
+0.0300 
+(iii) 
+0.6636 
+(iv) 
+0.5738 
+(v) 
+0.1198 
+For question No. 14 to 16, refer to the following problem: 
+AutoDrive Motors conducted a survey among 500 recent customers to better understand how 
+age influences vehicle preference, helping them plan future stock orders. The drivers were 
+grouped by age category (Young: 16–30, Old: 31+) and vehicle preference (SUV or Compact). 
+The results of the survey are summarized in the following table: (CLO 3) 
+ 
+ 
+Vehicle Preference 
+ 
+ 
+SUV 
+Compact 
+Age 
+Young 
+200 
+80 
+ 
+Old 
+150 
+70 
+14. If a randomly selected customer from this survey is “old”, what is the probability that the 
+customer prefer SUVs? (1 mark) 
+(i) 
+0.2857 
+(ii) 
+0.5333 
+(iii) 
+0.4667 
+(iv) 
+0.3182 
+(v) 
+0.6818 
+
+ 
+5 
+15. If a randomly selected customer from the survey prefers “compact”, what is the probability 
+that the customer will be young? ( 1 mark) 
+(i) 
+0.2857 
+(ii) 
+0.5333 
+(iii) 
+0.4667 
+(iv) 
+0.3182 
+(v) 
+0.6818 
+ 
+16. If AutoDrive Motors runs a compact car promotion targeted at young customers, what is 
+the probability that a randomly selected compact car buyer is not young? (1 mark) 
+(i) 
+0.2857 
+(ii) 
+0.5333 
+(iii) 
+0.4667 
+(iv) 
+0.3182 
+(v) 
+0.6818 
+ 
+For question No. 17 to 18, refer to the following problem: 
+The following table list the average oil consumption in thousands of barrels per day for the top 
+six oil consuming countries. (CLO 2) 
+Country 
+Consumption (thousands of barrels per day) 
+United Sates of Americas 
+19,690 
+India 
+4,489 
+Japan 
+4,026 
+Russia 
+3,594 
+Saudi Arabia 
+3,237 
+ 
+17. Determine the 75th percentile. (2 mark) 
+(i) 
+12089.5 
+(ii) 
+3415.5 
+(iii) 
+4026 
+(iv) 
+16649.8 
+ 
+18. Determine the number of outliers in the above data? (2 mark) 
+(i) 
+three 
+(ii) 
+one 
+(iii) 
+two 
+(iv) 
+None of the options 
+ 
+For question No. 19 to 20, refer to the following problem: 
+VibePulse, an Indian wearable-tech brand headquartered in Hyderabad, manufactures and sells 
+smartwatches targeted at young professionals and fitness-conscious consumers. One of its best-
+selling products is the VibePulse Active, known for its lightweight design, health-tracking 
+features, and competitive price point. 
+
+ 
+6 
+Battery life is one of the most important performance metrics influencing customer satisfaction 
+and return rates. Based on in-house testing, the average battery life per full charge for the 
+VibePulse Active is advertised as 600 hours (i.e., approximately 25 days in typical usage). 
+However, actual battery life varies due to differences in usage patterns, app activity, and 
+environmental factors. To monitor quality and manage warranty costs, the VibePulse product 
+team models battery performance data collected from internal tests and customer feedback. 
+According to this data, the battery life per charge follows a normal distribution with mean 600 
+hours and standard deviation 12 hours. (CLO 2) 
+19. To anticipate potential negative reviews or early complaints, the team wants to estimate 
+how many smartwatches in the current 500-unit batch are likely to deliver less than 582 hours 
+of battery life on a full charge. How many smartwatches are expected to have battery life lower 
+than 582 hours? (answer can be rounded off to the nearest one decimal place) (2 mark) 
+(i) 
+466.6 
+(ii) 
+498.5 
+(iii) 
+482.0 
+(iv) 
+33.4 
+(v) 
+7.5 
+20. As part of its customer satisfaction policy, VibePulse offers a no-questions-asked free 
+replacement for any smartwatch that falls in the bottom 1% of battery performance. The team 
+wants to determine what that cutoff point should be, in terms of hours of battery life. What is 
+the maximum battery life (in hours) a smartwatch can have and still qualify for a replacement 
+under this policy? (answer can be rounded off to the nearest one decimal place)  (2 mark) 
+(i) 
+627.9 hrs 
+(ii) 
+572.1 hrs 
+(iii) 
+599.9 hrs 
+(iv) 
+588.0 hrs 
+(v) 
+597.7 hrs 
+For question No. 21 to 23, refer to the following problem: 
+TrendNest Fashion, an emerging online clothing and accessories brand, caters primarily to 
+young, urban shoppers across India. Known for its flash sales and influencer-led marketing 
+campaigns, the website receives significant spikes in user traffic during peak hours. On 
+average, TrendNest records 40 visits per half an hour. With the festive season approaching, the 
+digital operations team wants to use probability-based forecasting to prepare its server 
+infrastructure for demand fluctuations and avoid website crashes or slowdowns. The operations 
+team at TrendNest uses the Poisson distribution to model hourly website visits.  
+21. What is the probability that the website will receive fewer than 75 visits (exclusive) in the 
+next hour? (2 marks) 
+(i)  0.7268 
+(ii)  0.0368 
+(iii) 0.3124 
+(iv) 0.2732 
+(v)  0.0392 
+
+ 
+7 
+22. What is the probability that the website will receive between 82 and 88 visits (inclusive) in 
+the next hour? 
+(i) 0.2559 
+(ii)  0.2129 
+(iii) 0.7867 
+(iv) 0.8296 
+23. What is the probability that the website will receive at least 90 visits in the next hour, 
+indicating a possible traffic surge? 
+(i)  0.8786 
+(ii)  0.1214 
+(iii) 0.1445 
+(iv) 0.9769 
+ 
+For question No. 24 to 25, refer to the following problem: 
+In the mobile app world, time is the new currency. LingoLoop is a fast-growing language-
+learning app that helps users master new languages through short-form video lessons. These 
+sessions, each lasting between 15–60 seconds, focus on vocabulary, pronunciation, and real-
+life dialogue examples. The app has seen explosive growth, with over 10 million downloads 
+globally. 
+With over 10 million downloads, LingoLoop’s success now hinges on improving user 
+engagement, retention, and premium conversion rates. While LingoLoop sees strong download 
+numbers, many users drop off after just a few minutes of usage, raising concerns about long-
+term retention and monetization. The product team wanted to understand user behaviour from 
+session duration. Understanding this would help prioritize onboarding design, content flow, 
+and ad placement. The analytics team pulled data from 100,000 user sessions over a 2-week 
+period. The primary metric analyzed was session length (in minutes), visualized using a 
+histogram to identify behavioural patterns. 
+ 
+ 
+
+ 
+8 
+24. Which of the following best describes the shape of the distribution? (2 marks) 
+(i) Symmetrical and bell-shaped 
+(ii) Right-skewed with skewness = +1.99  
+(iii) Right-skewed with skewness = -1.99 
+(iii) Uniform 
+(iv) Left-skewed with skewness = -1.99 
+(v) Left-skewed with skewness = +1.99 
+ 
+25. What minimum percentage of session lengths fall within 2 standard deviations of the 
+mean? (2 marks) 
+(i) 75% 
+(ii) 95% 
+(iii) 89% 
+(iv) 68% 
+ 
+For question No. 26 to 28, refer to the following problem: 
+GreenBasket, one of India’s fastest-growing grocery apps, is experimenting with pricing 
+strategies for its new Cold-Pressed Sunflower Oil (1-litre pack), recently added under the 
+premium pantry range. To understand how customers respond to different price points, 
+GreenBasket’s marketing team ran a behavioural pricing test. Instead of a fixed MRP, the price 
+of this item was randomly generated between ₹300 and ₹500 for each visitor to the app, every 
+price within this range had an equal chance of being shown. 
+26. What is the expected (average) price shown to a customer for the oil during this pricing 
+experiment? (2 marks) 
+(i) ₹350 
+(ii) ₹410 
+(iii) ₹400 
+(iv) ₹375 
+ 
+27. What is the probability that a customer is shown a price less than ₹420? (2 marks) 
+(i) 0.20 
+(ii) 0.60  
+(iii) 0.40 
+(iv) 0.75 
+ 
+28. What is the chance a customer sees a price between ₹350 and ₹450? (2 marks) 
+(i)  50%  
+(ii)  25% 
+(iii) 75% 
+(iv) 100% 
+ 
+
+ 
+9 
+For question No. 29 to 32, refer to the following problem: 
+SnapKart, a growing mid-size e-commerce platform, closely monitors customer activity to 
+improve its logistics, marketing, and recommendation systems. One key metric it tracks is the 
+number of orders placed per week by active customers. 
+Based on recent data collected from a representative sample of 10,000 active customers, 
+SnapKart’s analytics team built the following distribution of weekly orders: 
+Orders per Week (X) 
+Number of Customers 
+0 
+2500 
+1 
+3500 
+2 
+2000 
+3 
+1200 
+4 
+800 
+ 
+29. What type of random variable best describes the "number of orders per week" made by a 
+randomly selected active SnapKart customer? (1 mark) 
+(i) Continuous Random Variable 
+(ii) Normal Random Variable 
+(iii) Discrete Random Variable 
+(iv) Binomial Random Variable 
+ 
+30. What is the expected number of orders per week for a randomly selected active customer? 
+(2 marks) 
+(i) 1.39 
+(ii) 1.43 
+(iii) 1.85 
+(iv) 2.20 
+ 
+ 
+31. What is the variance of the number of weekly orders per customer? (2 marks) 
+(i) 11.6245 
+(ii) 1.4651 
+(iii) 2.8500 
+(iv) 0.000 
+ 
+32. Which of the following interpretations is most appropriate? (2 marks) 
+(i) On average, customers place between 3 and 4 orders per week 
+(ii) 63% of customers place exactly 1 order per week 
+(iii) 60% of customers places at most 1 order per week 
+(iv) 14% of customers place exactly 3 order per week 
+(v) None of the above  
+ 
+ 
+ 
+
+ 
+10 
+For question No. 33 to 36, refer to the following problem: 
+ 
+ZipGo Logistics, a fast-growing e-commerce logistics provider, is evaluating its delivery 
+performance in Mumbai to enhance customer satisfaction and streamline operations. The 
+company’s operations team is particularly focused on analyzing the delivery time for Standard 
+Shipping orders, measured from the moment an order is placed to when it reaches the customer. 
+Based on a sample of 10,000 recent deliveries, the team found that delivery times (in days) are 
+approximately normally distributed, with mean (μ) = 5.0 days and standard Deviation (σ) = 1.2 
+days. Using this distribution, ZipGo is applying Z-score analysis to evaluate unusual delays, 
+set performance benchmarks, and design service-level guarantees. 
+ 
+33. What is the Z-score for an order that took 7.5 days to deliver? (2 marks) 
+(i) 2.08 
+(ii) 1.50 
+(iii) 3.10 
+(iv) -1.25 
+ 
+34. Which of the following delivery times would be considered unusually fast (more than 2 
+standard deviations below the mean)? (2 marks) 
+(i) 6.0 days 
+(ii)  2.4 days 
+(iii) 3.5 days 
+(iv) 5.0 days 
+ 
+35. If ZipGo wants to guarantee that 95% of standard deliveries will reach on or before a 
+certain number of days, what should that delivery promise be? (2 marks) 
+(i) 7.40 days 
+(ii) 5.84 days 
+(iii) 8.20 days 
+(iv) 6.96 days 
+ 
+36. A customer’s order reached in 1.0 days. What can we conclude about this delivery? (2 
+marks) 
+(i) It can be considered as an outlier 
+(ii) It was within 3 standard deviation from the mean 
+(iii) It was within 2 standard deviation from the mean 
+(iv) It was within 1 standard deviation from the mean 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+11 
+For question No. 37 to 40, refer to the following problem: 
+The analytics team at a leading retail market research firm analyzed the monthly store-level 
+sales (in ₹ lakhs) for the past 12 months across four prominent retail stores: NatureFresh 
+Organics, SmartDeals Hypermart, ValueZone Mart, RetailEdge Superstore 
+To visualize the spread, central tendency, and outliers of the sales distributions, the team created 
+a comparative box plot for these four stores: NatureFresh Organics (Box Plot A), SmartDeals 
+Hypermart (Box Plot B), ValueZone Mart (Box Plot C), RetailEdge Superstore (Box Plot D). 
+Each box plot summarizes the 12 monthly sales values.  
+ 
+ 
+37. Which store has the highest median monthly sales? (2 marks) 
+(i) NatureFresh Organics 
+(ii) SmartDeals Hypermart 
+(iii) ValueZone Mart 
+(iv) RetailEdge Superstore 
+ 
+38. Which store shows the widest interquartile range (IQR), indicating the highest variability 
+in the central 50% of its monthly sales? (2 marks) 
+(i) NatureFresh Organics 
+(ii) SmartDeals Hypermart 
+(iii) ValueZone Mart 
+(iv) RetailEdge Superstore 
+39. Arrange the four stores in order of increasing median monthly sales. (2 marks) 
+(i)  A < B < C < D 
+(ii)  A < B < D < C 
+(iii) B < A < D < C 
+(iv) A < D < B < C 
+
+ 
+12 
+40. For SmartDeals Hypermart, what are the lower and upper bounds for identifying outliers 
+using the IQR method? (2 marks) 
+(i) ₹0 lakh, ₹13.5 lakh 
+(ii) ₹2.1 lakh, ₹12.28 lakh 
+(iii) ₹1.62 lakh, ₹12.71 lakh 
+(iv) ₹2.7 lakh, ₹17.24 lakh 
+(v) None of the above options 
+ 
+ 

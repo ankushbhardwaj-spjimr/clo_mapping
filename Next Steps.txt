@@ -1,0 +1,4 @@
+07-05-2026
+1. prepare a summary of where questions are not marked, total != sum of marks , etc
+2. identify and extract CLO mapping also and summary where CLO are not marked.
+3. Create a ranking system for all CLOs against each question.

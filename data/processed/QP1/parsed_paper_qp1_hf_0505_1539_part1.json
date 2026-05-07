@@ -1,0 +1,162 @@
+{
+    "total_marks": 80.0,
+    "sections": [
+        {
+            "section_name": "Section A",
+            "section_total_marks": null,
+            "sub_sections": null,
+            "questions": [
+                {
+                    "question_number": "1",
+                    "text_preview": "There are three companies that produce a critical electronic navigation component (ENC) used in the aerospace industry.",
+                    "marks": 2.0
+                },
+                {
+                    "question_number": "2",
+                    "text_preview": "The auditor has just received a tax return for a self-employed individual that contains one suspicious expense deduction.",
+                    "marks": 2.0
+                },
+                {
+                    "question_number": "3",
+                    "text_preview": "What is the probability that a randomly selected tax return contains two suspicious deductions?",
+                    "marks": 2.0
+                },
+                {
+                    "question_number": "4",
+                    "text_preview": "If the auditor receives a tax return with no suspicious deductions, what is the probability that it is fraudulent?",
+                    "marks": 2.0
+                }
+            ]
+        },
+        {
+            "section_name": "Section B",
+            "section_total_marks": null,
+            "sub_sections": null,
+            "questions": [
+                {
+                    "question_number": "5",
+                    "text_preview": "MileGuard wants to offer a free replacement guarantee for any tire that fails early.",
+                    "marks": 2.0
+                },
+                {
+                    "question_number": "6",
+                    "text_preview": "For advertising purposes, MileGuard would like to make the following statement:",
+                    "marks": 2.0
+                },
+                {
+                    "question_number": "7",
+                    "text_preview": "MileGuard has recently fulfilled a large order of 3,000 tires.",
+                    "marks": 2.0
+                }
+            ]
+        },
+        {
+            "section_name": "Section C",
+            "section_total_marks": null,
+            "sub_sections": null,
+            "questions": [
+                {
+                    "question_number": "8",
+                    "text_preview": "Approximately how many days had daily order volumes between 1,050 and 1,350?",
+                    "marks": 2.0
+                },
+                {
+                    "question_number": "9",
+                    "text_preview": "To be well prepared for high and low demand scenarios, the operations team wants to know the range within which 95% of daily order volumes fall.",
+                    "marks": 2.0
+                }
+            ]
+        },
+        {
+            "section_name": "Section D",
+            "section_total_marks": null,
+            "sub_sections": null,
+            "questions": [
+                {
+                    "question_number": "10",
+                    "text_preview": "What is the probability that the sample of 20 people will have 18 or fewer who experience pain relief?",
+                    "marks": 2.0
+                },
+                {
+                    "question_number": "11",
+                    "text_preview": "What is the expected number of people in the sample who will experience pain relief?",
+                    "marks": 2.0
+                },
+                {
+                    "question_number": "12",
+                    "text_preview": "What is the standard deviation in the number of people who experience pain relief?",
+                    "marks": 2.0
+                }
+            ]
+        },
+        {
+            "section_name": "Section E",
+            "section_total_marks": null,
+            "sub_sections": null,
+            "questions": [
+                {
+                    "question_number": "13",
+                    "text_preview": "An electrical contractor orders circuits from a wholesale supplier.",
+                    "marks": 2.0
+                }
+            ]
+        },
+        {
+            "section_name": "Section F",
+            "section_total_marks": null,
+            "sub_sections": null,
+            "questions": [
+                {
+                    "question_number": "14",
+                    "text_preview": "If a randomly selected customer from this survey is \u201cold\u201d, what is the probability that the customer prefer SUVs?",
+                    "marks": 1.0
+                },
+                {
+                    "question_number": "15",
+                    "text_preview": "If a randomly selected customer from the survey prefers \u201ccompact\u201d, what is the probability that the customer will be young?",
+                    "marks": 1.0
+                },
+                {
+                    "question_number": "16",
+                    "text_preview": "If AutoDrive Motors runs a compact car promotion targeted at young customers, what is the probability that a randomly selected compact car buyer is not young?",
+                    "marks": 1.0
+                }
+            ]
+        },
+        {
+            "section_name": "Section G",
+            "section_total_marks": null,
+            "sub_sections": null,
+            "questions": [
+                {
+                    "question_number": "17",
+                    "text_preview": "Determine the 75th percentile.",
+                    "marks": 2.0
+                },
+                {
+                    "question_number": "18",
+                    "text_preview": "Determine the number of outliers in the above data?",
+                    "marks": 2.0
+                }
+            ]
+        },
+        {
+            "section_name": "Section H",
+            "section_total_marks": null,
+            "sub_sections": null,
+            "questions": [
+                {
+                    "question_number": "19",
+                    "text_preview": "Battery life is one of the most important performance metrics influencing customer satisfaction and return rates.",
+                    "marks": null
+                },
+                {
+                    "question_number": "20",
+                    "text_preview": null,
+                    "marks": null
+                }
+            ]
+        }
+    ],
+    "questions": null
+}

@@ -1,0 +1,115 @@
+{
+    "total_marks": 50.0,
+    "sections": [
+        {
+            "section_name": "SECTION 1",
+            "questions": [
+                {
+                    "question_number": "I. ",
+                    "text_preview": "Suzuki Company entered into the following transactions. Classify each as \n\u2022 an operating activity-O \n\u2022 investing activity-I \n\u2022 financing activity-F \n\u2022 non-cash activity-NC or \n\u2022 none of the above-N",
+                    "marks": 10.0
+                },
+                {
+                    "question_number": "II.",
+                    "text_preview": "Also state whether the transaction results in an increase(I ) I n cash, a decrease(D ) in cash, or no effect on cash. ( Marks: 10) (CLO 4)",
+                    "marks": 10.0
+                }
+            ]
+        },
+        {
+            "section_name": "SECTION 2",
+            "questions": [
+                {
+                    "question_number": "I.",
+                    "text_preview": "Section 2A: (12 Marks)\n1. Explain the primary purpose and an advantage of using Common-Sized Statements and Horizontal Analysis in financial statement analysis. (4 Marks) (CLO 5)",
+                    "marks": 4.0
+                },
+                {
+                    "question_number": "II.",
+                    "text_preview": "2. Define liquidity and solvency in the context of financial health. Why is it important for an analyst to assess both, rather than just one? (4 Marks) (CLOs 5 & 6)",
+                    "marks": 4.0
+                },
+                {
+                    "question_number": "III.",
+                    "text_preview": "3. Explain the components of the 3-step DuPont Analysis and how breaking down Return on Equity (ROE) using this framework provides deeper insights than just looking at the ROE ratio alone. (4 Marks) (CLOs 4,5,6)",
+                    "marks": 4.0
+                },
+                {
+                    "question_number": "IV.",
+                    "text_preview": "Section 2B: (18 Marks)\n1. As the Chief Financial Officer (CFO) of \u201cTech Innovate Inc.\u201d, you are presented with the following summary of financial ratios for the past two years: (CLOs 4,5,6)",
+                    "marks": 18.0
+                }
+            ]
+        },
+        {
+            "section_name": "SECTION 2A",
+            "questions": [
+                {
+                    "question_number": "I.",
+                    "text_preview": "1. Explain the primary purpose and an advantage of using Common-Sized Statements and Horizontal Analysis in financial statement analysis. (4 Marks) (CLO 5)",
+                    "marks": 4.0
+                },
+                {
+                    "question_number": "II.",
+                    "text_preview": "2. Define liquidity and solvency in the context of financial health. Why is it important for an analyst to assess both, rather than just one? (4 Marks) (CLOs 5 & 6)",
+                    "marks": 4.0
+                },
+                {
+                    "question_number": "III.",
+                    "text_preview": "3. Explain the components of the 3-step DuPont Analysis and how breaking down Return on Equity (ROE) using this framework provides deeper insights than just looking at the ROE ratio alone. (4 Marks) (CLOs 4,5,6)",
+                    "marks": 4.0
+                }
+            ]
+        },
+        {
+            "section_name": "SECTION 2B",
+            "questions": [
+                {
+                    "question_number": "I.",
+                    "text_preview": "1. As the Chief Financial Officer (CFO) of \u201cTech Innovate Inc.\u201d, you are presented with the following summary of financial ratios for the past two years: (CLOs 4,5,6)",
+                    "marks": 18.0
+                },
+                {
+                    "question_number": "II.",
+                    "text_preview": "Required (6 Marks): \n(a) Analyze the trends in Tech Innovate Inc.'s financial health from Year 1 to Year 2, comparing them to the industry average. \n(b) Based on your analysis, provide two key areas of concern that you, as CFO, would prioritize for immediate action. For each area, suggest one specific strategic initiative.",
+                    "marks": 6.0
+                },
+                {
+                    "question_number": "III.",
+                    "text_preview": "2. \u201cGlobal Innovators Inc.\u201d reported a Return on Equity (ROE) of 15% last year. The CEO believes this is good but wants to understand the underlying drivers and how future strategic decisions might impact it. (CLOs 4,5,6)",
+                    "marks": 6.0
+                },
+                {
+                    "question_number": "IV.",
+                    "text_preview": "Required (6 Marks): \n(a) Explain to the CEO how ROE can be influenced by decisions related to: (i) Pricing Strategy, (ii) Asset Utilization, and (iii) Debt Financing. \n(b) If Global Innovators Inc. decides to invest heavily in a new, state-of-the-art manufacturing plant, which component of the DuPont analysis (profitability, asset turnover, or financial leverage) would be most directly affected in the short-term, and how? As CEO, what would be your expectation for the long-term impact on ROE?",
+                    "marks": 6.0
+                }
+            ]
+        },
+        {
+            "section_name": "SECTION 2C",
+            "questions": [
+                {
+                    "question_number": "I.",
+                    "text_preview": "Financial Decisions and Working Capital You are advising a newly appointed CEO on managing the company's working capital. The CEO is considering the following independent business decisions: (CLOs 4,5,6)",
+                    "marks": 6.0
+                },
+                {
+                    "question_number": "II.",
+                    "text_preview": "1. Implementing a stricter credit policy for customers, reducing the average collection period.",
+                    "marks": 6.0
+                },
+                {
+                    "question_number": "III.",
+                    "text_preview": "2. Adopting a \u201cJust-In-Time\u201d (JIT) inventory system, significantly reducing raw material and finished goods stock.",
+                    "marks": 6.0
+                },
+                {
+                    "question_number": "IV.",
+                    "text_preview": "3. Extending payment terms with key suppliers from 30 days to 60 days.",
+                    "marks": 6.0
+                }
+            ]
+        }
+    ]
+}

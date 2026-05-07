@@ -1,0 +1,71 @@
+{
+    "total_marks": 50.0,
+    "sections": [
+        {
+            "section_name": "SECTION 1",
+            "section_total_marks": 20.0,
+            "sub_sections": null,
+            "questions": [
+                {
+                    "question_number": "1",
+                    "text_preview": "Suzuki Company entered into the following transactions. Classify each as ...",
+                    "marks": 10.0
+                },
+                {
+                    "question_number": "2",
+                    "text_preview": "You are the CFO of Ecofoods Ltd, a leading player in the food and beverage industry, whose results have been recently declared.",
+                    "marks": 10.0
+                }
+            ]
+        },
+        {
+            "section_name": "SECTION 2",
+            "section_total_marks": 30.0,
+            "sub_sections": [
+                {
+                    "sub_section_name": "Section 2A",
+                    "sub_section_total_marks": 12.0,
+                    "questions": [
+                        {
+                            "question_number": "1",
+                            "text_preview": "Explain the primary purpose and an advantage of using Common-Sized Statements and Horizontal Analysis in financial statement analysis.",
+                            "marks": 4.0
+                        },
+                        {
+                            "question_number": "2",
+                            "text_preview": "Define liquidity and solvency in the context of financial health.",
+                            "marks": 4.0
+                        },
+                        {
+                            "question_number": "3",
+                            "text_preview": "Explain the components of the 3-step DuPont Analysis and how breaking down Return on Equity (ROE) using this framework provides deeper insights than just looking at the ROE ratio alone.",
+                            "marks": 4.0
+                        }
+                    ]
+                },
+                {
+                    "sub_section_name": "Section 2B",
+                    "sub_section_total_marks": 18.0,
+                    "questions": [
+                        {
+                            "question_number": "1",
+                            "text_preview": "As the Chief Financial Officer (CFO) of 'Tech Innovate Inc.', you are presented with the following summary of financial ratios for the past two years:",
+                            "marks": 6.0
+                        },
+                        {
+                            "question_number": "2",
+                            "text_preview": "'Global Innovators Inc.' reported a Return on Equity (ROE) of 15% last year.",
+                            "marks": 6.0
+                        },
+                        {
+                            "question_number": "3",
+                            "text_preview": "Financial Decisions and Working Capital You are advising a newly appointed CEO on managing the company's working capital.",
+                            "marks": 6.0
+                        }
+                    ]
+                }
+            ],
+            "questions": null
+        }
+    ]
+}

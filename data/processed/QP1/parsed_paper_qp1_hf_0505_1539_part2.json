@@ -1,0 +1,116 @@
+{
+    "total_marks": null,
+    "sections": null,
+    "questions": [
+        {
+            "question_number": "19",
+            "text_preview": "To anticipate potential negative reviews or early complaints, the team wants to estimate how many smartwatches in the current 500-unit batch are likely to deliver less than 582 hours of battery life on a full charge.",
+            "marks": 2.0
+        },
+        {
+            "question_number": "20",
+            "text_preview": "As part of its customer satisfaction policy, VibePulse offers a no-questions-asked free replacement for any smartwatch that falls in the bottom 1% of battery performance.",
+            "marks": 2.0
+        },
+        {
+            "question_number": "21",
+            "text_preview": "What is the probability that the website will receive fewer than 75 visits (exclusive) in the next hour?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "22",
+            "text_preview": "What is the probability that the website will receive between 82 and 88 visits (inclusive) in the next hour?",
+            "marks": null
+        },
+        {
+            "question_number": "23",
+            "text_preview": "What is the probability that the website will receive at least 90 visits in the next hour, indicating a possible traffic surge?",
+            "marks": null
+        },
+        {
+            "question_number": "24",
+            "text_preview": "Which of the following best describes the shape of the distribution?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "25",
+            "text_preview": "What minimum percentage of session lengths fall within 2 standard deviations of the mean?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "26",
+            "text_preview": "What is the expected (average) price shown to a customer for the oil during this pricing experiment?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "27",
+            "text_preview": "What is the probability that a customer is shown a price less than \u20b9420?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "28",
+            "text_preview": "What is the chance a customer sees a price between \u20b9350 and \u20b9450?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "29",
+            "text_preview": "What type of random variable best describes the number of orders per week made by a randomly selected active SnapKart customer?",
+            "marks": 1.0
+        },
+        {
+            "question_number": "30",
+            "text_preview": "What is the expected number of orders per week for a randomly selected active customer?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "31",
+            "text_preview": "What is the variance of the number of weekly orders per customer?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "32",
+            "text_preview": "Which of the following interpretations is most appropriate?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "33",
+            "text_preview": "What is the Z-score for an order that took 7.5 days to deliver?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "34",
+            "text_preview": "Which of the following delivery times would be considered unusually fast (more than 2 standard deviations below the mean)?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "35",
+            "text_preview": "If ZipGo wants to guarantee that 95% of standard deliveries will reach on or before a certain number of days, what should that delivery promise be?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "36",
+            "text_preview": "A customer\u2019s order reached in 1.0 days. What can we conclude about this delivery?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "37",
+            "text_preview": "Which store has the highest median monthly sales?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "38",
+            "text_preview": "Which store shows the widest interquartile range (IQR), indicating the highest variability in the central 50% of its monthly sales?",
+            "marks": 2.0
+        },
+        {
+            "question_number": "39",
+            "text_preview": "Arrange the four stores in order of increasing median monthly sales.",
+            "marks": 2.0
+        },
+        {
+            "question_number": "40",
+            "text_preview": "For SmartDeals Hypermart, what are the lower and upper bounds for identifying outliers using the IQR method?",
+            "marks": 2.0
+        }
+    ]
+}
