@@ -1,8 +1,10 @@
 # Extraction Settings
 paths:
   input_pdf: "C:\\Users\\Ankush\\Desktop\\Projects\\CLO mapping\\data\\QP_1.pdf "
-  output_text: "C:\\Users\\Ankush\\Desktop\\Projects\\CLO mapping\\data\\processed\\QP1\\extracted_content_QP1.txt"
+  # output_text: "C:\\Users\\Ankush\\Desktop\\Projects\\CLO mapping\\data\\processed\\QP1\\extracted_content_QP1.txt"
+  output_text: "C:\\Users\\Ankush\\Desktop\\Projects\\CLO mapping\\clo_mapping\\data\\processed\\extracted_content.txt"
   output_json: "C:\\Users\\Ankush\\Desktop\\Projects\\CLO mapping\\data\\processed\\QP1\\parsed_paper_qp1_hf_0505_1539_part1.json"
+  clo_json: "C:\\Users\\Ankush\\Desktop\\Projects\\CLO mapping\\clo_mapping\\data\\processed\\QP2\\CLO\\clo_extraction_qp2"
 
 settings:
   start_page: 0          # 0-indexed
@@ -38,6 +40,15 @@ model_settings:
 
 hf_model_settings:
   name: "meta-llama/Meta-Llama-3-70B-Instruct"
+  similarity_model: "sentence-transformers/all-MiniLM-L6-v2"
+
+clos:
+  CLO1: "Understand and apply accounting concepts"
+  CLO2: "Record basic accounting transactions and prepare periodic financial statements"
+  CLO3: "Interpretation and communication of the information contained in basic financial statements and explain the limitations of such statements"
+  CLO4: "To critically appreciate the inter-linkages between financial statements"
+  CLO5: "Familiarize themselves with the use of tools needed for an analysis of Financial statements, from the viewpoint of a practice-oriented business manager"
+  CLO6: "Understand, calculate and interpret ratios with the aim of making informed business decisions"
 
 
   best_promnt_yet: |

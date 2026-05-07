@@ -1,0 +1,122 @@
+[
+    {
+        "question": "Classify each transaction as an operating activity-O, investing activity-I, financing activity-F, non-cash activity-NC or none of the above-N",
+        "extracted_clo": "CLO 4",
+        "semantic_alignment_ratings": {
+            "CLO1": 5,
+            "CLO2": 5,
+            "CLO3": 1,
+            "CLO4": 1,
+            "CLO5": 1,
+            "CLO6": 1
+        }
+    },
+    {
+        "question": "Prepare a Letter to the shareholder highlighting the performance overview of the company in the annual report",
+        "extracted_clo": "CLOs 4,5,6",
+        "semantic_alignment_ratings": {
+            "CLO1": 1,
+            "CLO2": 1,
+            "CLO3": 5,
+            "CLO4": 2,
+            "CLO5": 2,
+            "CLO6": 1
+        }
+    },
+    {
+        "question": "Explain the primary purpose and an advantage of using Common-Sized Statements and Horizontal Analysis in financial statement analysis",
+        "extracted_clo": "CLO 5",
+        "semantic_alignment_ratings": {
+            "CLO1": 2,
+            "CLO2": 1,
+            "CLO3": 4,
+            "CLO4": 3,
+            "CLO5": 5,
+            "CLO6": 2
+        }
+    },
+    {
+        "question": "Define liquidity and solvency in the context of financial health. Why is it important for an analyst to assess both, rather than just one?",
+        "extracted_clo": "CLOs 5 & 6",
+        "semantic_alignment_ratings": {
+            "CLO1": 2,
+            "CLO2": 1,
+            "CLO3": 4,
+            "CLO4": 5,
+            "CLO5": 4,
+            "CLO6": 3
+        }
+    },
+    {
+        "question": "Explain the components of the 3-step DuPont Analysis and how breaking down Return on Equity (ROE) using this framework provides deeper insights than just looking at the ROE ratio alone",
+        "extracted_clo": "CLOs 4,5,6",
+        "semantic_alignment_ratings": {
+            "CLO1": 2,
+            "CLO2": 1,
+            "CLO3": 4,
+            "CLO4": 5,
+            "CLO5": 5,
+            "CLO6": 5
+        }
+    },
+    {
+        "question": "Analyze the trends in Tech Innovate Inc.'s financial health from Year 1 to Year 2, comparing them to the industry average",
+        "extracted_clo": "CLOs 4,5,6",
+        "semantic_alignment_ratings": {
+            "CLO1": 2,
+            "CLO2": 1,
+            "CLO3": 4,
+            "CLO4": 4,
+            "CLO5": 5,
+            "CLO6": 5
+        }
+    },
+    {
+        "question": "Based on your analysis, provide two key areas of concern that you, as CFO, would prioritize for immediate action",
+        "extracted_clo": "CLOs 4,5,6",
+        "semantic_alignment_ratings": {
+            "CLO1": 1,
+            "CLO2": 1,
+            "CLO3": 4,
+            "CLO4": 5,
+            "CLO5": 5,
+            "CLO6": 5
+        }
+    },
+    {
+        "question": "Explain to the CEO how ROE can be influenced by decisions related to: (i) Pricing Strategy, (ii) Asset Utilization, and (iii) Debt Financing",
+        "extracted_clo": "CLOs 4,5,6",
+        "semantic_alignment_ratings": {
+            "CLO1": 2,
+            "CLO2": 1,
+            "CLO3": 3,
+            "CLO4": 5,
+            "CLO5": 5,
+            "CLO6": 5
+        }
+    },
+    {
+        "question": "If Global Innovators Inc. decides to invest heavily in a new, state-of-the-art manufacturing plant, which component of the DuPont analysis would be most directly affected in the short-term, and how?",
+        "extracted_clo": "CLOs 4,5,6",
+        "semantic_alignment_ratings": {
+            "CLO1": 2,
+            "CLO2": 1,
+            "CLO3": 2,
+            "CLO4": 5,
+            "CLO5": 5,
+            "CLO6": 5
+        }
+    },
+    {
+        "question": "For each decision, explain its direct impact on the company's Cash Conversion Cycle (CCC) and discuss one potential advantage and one potential disadvantage for the business as a whole",
+        "extracted_clo": "CLOs 4,5,6",
+        "semantic_alignment_ratings": {
+            "CLO1": 2,
+            "CLO2": 1,
+            "CLO3": 3,
+            "CLO4": 5,
+            "CLO5": 5,
+            "CLO6": 5
+        }
+    }
+]
