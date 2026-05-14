@@ -4,7 +4,7 @@ paths:
   # output_text: "C:\\Users\\Ankush\\Desktop\\Projects\\CLO mapping\\data\\processed\\QP1\\extracted_content_QP1.txt"
   output_text: "C:\\Users\\Ankush\\Desktop\\Projects\\CLO mapping\\clo_mapping\\data\\processed\\extracted_content.txt"
   output_json: "C:\\Users\\Ankush\\Desktop\\Projects\\CLO mapping\\data\\processed\\QP1\\parsed_paper_qp1_hf_0505_1539_part1.json"
-  clo_json: "C:\\Users\\Ankush\\Desktop\\Projects\\CLO mapping\\clo_mapping\\data\\processed\\QP2\\CLO\\clo_extraction_qp2"
+  clo_json: "C:\\Users\\Ankush\\Desktop\\Projects\\CLO mapping\\clo_mapping\\data\\processed\\QP2\\CLO\\clo_extraction_qp2_0805_1439"
 
 settings:
   start_page: 0          # 0-indexed
