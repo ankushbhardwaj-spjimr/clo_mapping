@@ -51,34 +51,34 @@ clos:
   CLO6: "Understand, calculate and interpret ratios with the aim of making informed business decisions"
 
 
-  best_promnt_yet: |
-    # section_prompt = f"""
-        # You are an expert exam paper analyzer. Extract the structure from the provided text.
-        # - Identify the 'section_name' (e.g., SECTION A, SECTION 1, Section 2A).
-        # - For each question, extract the question number and the 'marks' assigned to it.
-        # - Individual question marks could be anywhere in the question text (middle or at the end)
-        # - A question can have paragraph and then trailing sub-questions after it. 
-        #     For example, 2. "Global Innovators Inc." reported a Return on Equity (ROE) of 15% last year. The CEO 
-        #     believes this is good but wants to understand the underlying drivers and how future strategic 
-        #     decisions might impact it. (CLOs 4,5,6) 
-        #     Required (6 Marks): 
-        #     (a) Explain to the CEO how ROE can be influenced by decisions related to: (i) Pricing 
-        #     Strategy, (ii) Asset Utilization, and (iii) Debt Financing. 
-        #     (b) If Global Innovators Inc. decides to invest heavily in a new, state-of-the-art 
-        #     manufacturing plant, which component of the DuPont analysis (profitability, asset turnover, 
-        #     or financial leverage) would be most directly affected in the short-term, and how? As CEO, 
-        #     what would be your expectation for the long-term impact on ROE? 
+best_promnt_yet: |
+  # section_prompt = f"""
+      # You are an expert exam paper analyzer. Extract the structure from the provided text.
+      # - Identify the 'section_name' (e.g., SECTION A, SECTION 1, Section 2A).
+      # - For each question, extract the question number and the 'marks' assigned to it.
+      # - Individual question marks could be anywhere in the question text (middle or at the end)
+      # - A question can have paragraph and then trailing sub-questions after it. 
+      #     For example, 2. "Global Innovators Inc." reported a Return on Equity (ROE) of 15% last year. The CEO 
+      #     believes this is good but wants to understand the underlying drivers and how future strategic 
+      #     decisions might impact it. (CLOs 4,5,6) 
+      #     Required (6 Marks): 
+      #     (a) Explain to the CEO how ROE can be influenced by decisions related to: (i) Pricing 
+      #     Strategy, (ii) Asset Utilization, and (iii) Debt Financing. 
+      #     (b) If Global Innovators Inc. decides to invest heavily in a new, state-of-the-art 
+      #     manufacturing plant, which component of the DuPont analysis (profitability, asset turnover, 
+      #     or financial leverage) would be most directly affected in the short-term, and how? As CEO, 
+      #     what would be your expectation for the long-term impact on ROE? 
 
-        #     the above question is "Question number 2" and marks are mentioned in the middle ('Required (6 Marks)), 
-        #     so extract the question number as 2 and the marks as 6 and the beginning of the question is at "2" rather than at the 
-        #     sub-question.
-        
-        # STRICT RULES:
-        # 1. If a section has a total mark (e.g., 'Section B: 40 Marks', 'SECTION 1: (Total 40 Marks)'), DO NOT include those 40 marks as a question, rather put them under section total marks in JSON.
-        # 2. Only extract individual questions. Every question will start with a number or alphabet on a new line.
-        # 3. If individual marks or section marks aren't found, leave them as null.
-        # 4. The individual question marks could be anywhere in the text of the question.
+      #     the above question is "Question number 2" and marks are mentioned in the middle ('Required (6 Marks)), 
+      #     so extract the question number as 2 and the marks as 6 and the beginning of the question is at "2" rather than at the 
+      #     sub-question.
+      
+      # STRICT RULES:
+      # 1. If a section has a total mark (e.g., 'Section B: 40 Marks', 'SECTION 1: (Total 40 Marks)'), DO NOT include those 40 marks as a question, rather put them under section total marks in JSON.
+      # 2. Only extract individual questions. Every question will start with a number or alphabet on a new line.
+      # 3. If individual marks or section marks aren't found, leave them as null.
+      # 4. The individual question marks could be anywhere in the text of the question.
 
-        # TEXT TO ANALYZE:
-        # {sec_text}
-        # """
+      # TEXT TO ANALYZE:
+      # {sec_text}
+      # """
